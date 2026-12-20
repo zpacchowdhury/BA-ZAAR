@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "BA-ZAAR",
+    "slug": "ba-zaar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#FFF8EF" },
+    "ios": { "supportsTablet": true },
+    "android": { "package": "com.bazaar.customer" },
+    "web": { "bundler": "metro" }
+  }
+}
